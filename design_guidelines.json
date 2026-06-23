@@ -1,0 +1,108 @@
+{
+  "project": {
+    "name": "StudentOS AI",
+    "tagline": "Stop Applying Everywhere. Start Applying Smart.",
+    "type": "saas_app",
+    "domain": "AI Career Operating System"
+  },
+  "theme_and_archetype": {
+    "theme": "DARK",
+    "archetype": "Archetype 4 (Swiss & High-Contrast) - Dark Mode Variation",
+    "vibe": "Linear / Cursor level. Premium SaaS, analytical, highly functional, uncluttered."
+  },
+  "design_principles": [
+    "Content-first over rigid grids.",
+    "Subtle borders and soft elevation over heavy gradients.",
+    "High contrast purely for structural hierarchy, using grayscale base with singular bright accent.",
+    "Emotionally directed: feels like an elite, high-performance command center for ambition.",
+    "Keyboard-first, agent-aware interface logic."
+  ],
+  "typography": {
+    "rules": "Strict avoidance of Inter, Space Grotesk, Roboto. Use distinctive, fresh fonts imported via Fontshare.",
+    "primary_heading": "Cabinet Grotesk",
+    "primary_body": "Satoshi",
+    "mono_accent": "JetBrains Mono",
+    "scale": {
+      "h1": "text-4xl sm:text-5xl font-medium tracking-tighter leading-tight",
+      "h2": "text-2xl sm:text-3xl font-medium tracking-tight",
+      "h3": "text-xl sm:text-2xl font-medium tracking-tight",
+      "h4": "text-lg font-medium",
+      "body": "text-sm sm:text-base leading-relaxed tracking-normal",
+      "overline_labels": "text-xs font-mono uppercase tracking-[0.2em]"
+    }
+  },
+  "color_palette": {
+    "description": "Deep black base, stark white text, minimal gray layers, and a singular high-contrast warning/signal color.",
+    "backgrounds": {
+      "app_bg": "#0A0A0B",
+      "sidebar_bg": "#0A0A0B",
+      "card_surface": "#121214",
+      "elevated_surface": "#1A1A1D"
+    },
+    "text": {
+      "primary": "#FFFFFF",
+      "secondary": "#A1A1AA",
+      "muted": "#71717A"
+    },
+    "borders": {
+      "subtle": "rgba(255, 255, 255, 0.06)",
+      "hover": "rgba(255, 255, 255, 0.15)"
+    },
+    "accents": {
+      "brand_primary": "#F59E0B",
+      "brand_hover": "#D97706",
+      "success": "#10B981",
+      "danger": "#EF4444",
+      "info": "#3B82F6"
+    }
+  },
+  "layout_and_spacing": {
+    "strategy": "Density and data correlation. Every pixel utilized. Control Room layout for dashboards.",
+    "sidebar": "Persistent left sidebar (w-64), slightly dimmed, unified header block.",
+    "grid": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4 tight gaps (gap-4 or gap-6).",
+    "padding": "Generous internal card padding (p-6) to prevent text collision."
+  },
+  "ui_components": {
+    "cards": "Cardless feel or extreme subtlety. bg-[#121214] border border-white/5. Max 8px border-radius.",
+    "buttons": "Primary: Flat amber background (#F59E0B), black text, no shadow. Secondary: Transparent, 1px border-white/10, white text.",
+    "kanban_tracker": "Horizontal scroll area. Columns have no background, just headers. Cards inside are draggable, bg-[#1A1A1D], 1px border-white/10.",
+    "forms_and_inputs": "Shadcn based but stripped of Vercel look. bg-[#0A0A0B], border-white/10, focus:border-amber-500. Sharp corners or rounded-md.",
+    "ai_chat_copilot": "Inline thread/panel style instead of floating chat bubbles. Soft containers, low contrast labels for agent outputs.",
+    "badges": "Clipped and almost flat. border-white/10 bg-white/5 text-xs font-mono."
+  },
+  "motion_and_interaction": {
+    "hover": "Subtle luminance shifts. Hovering a card changes border from white/5 to white/15.",
+    "ai_generation": "Use haptic-like visual cues, small pulses, or a 'tracing beam' mask over the border instead of standard loading spinners."
+  },
+  "media_assets": {
+    "images": [
+      {
+        "category": "hero_background_abstract",
+        "url": "https://images.pexels.com/photos/12198534/pexels-photo-12198534.jpeg",
+        "description": "Abstract minimalism with dark circular geometry. Use for login page or empty state backgrounds."
+      },
+      {
+        "category": "company_logo_placeholder",
+        "url": "https://images.pexels.com/photos/26576975/pexels-photo-26576975.jpeg",
+        "description": "Minimalist logo placeholder for employer/company avatars in the job feed."
+      }
+    ],
+    "icons": {
+      "library": "lucide-react",
+      "usage": "Use consistently with 1.5 stroke width."
+    }
+  },
+  "testing_and_attributes": {
+    "data_testid": "MANDATORY on all interactive and key informational elements. Kebab-case, role-based. Examples: data-testid=\"sidebar-nav-dashboard\", data-testid=\"job-card-apply-btn\", data-testid=\"resume-upload-zone\"."
+  },
+  "instructions_to_main_agent": [
+    "In index.css, add @import url('https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&f[]=cabinet-grotesk@400,500,700,800&display=swap'); to install the fonts.",
+    "Configure tailwind.config.js to use 'Cabinet Grotesk' for sans/headings and 'Satoshi' for body text.",
+    "Override Tailwind's default colors and Shadcn CSS variables in index.css to match the Deep Black / Amber palette defined in color_palette.",
+    "Avoid generic Bootstrap-like row layouts. Use the 'Bento' or 'Control Room' grid rules defined.",
+    "Apply optical alignment. Avoid center-alignment disease.",
+    "Implement the Kanban Application Tracker with horizontal scrolling.",
+    "Ensure Dark Mode is canonical (default). Base background should be #0A0A0B, not pure #000000.",
+    "Use data-testid attributes on EVERYTHING interactive."
+  ]
+}
